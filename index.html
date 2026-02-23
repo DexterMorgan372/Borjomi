@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title> სახლი ბორჯომში</title>
+  <link rel="stylesheet" href="style.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Noto+Sans+Georgian:wght@300;400;600&display=swap" rel="stylesheet"/>
+</head>
+<body>
+
+  <!-- ANIMATED BACKGROUND -->
+  <div class="bg-scene">
+    <div class="forest-layer">
+      <!-- SVG Trees -->
+      <svg class="trees" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMax meet" xmlns="http://www.w3.org/2000/svg">
+        <!-- Multiple fir trees -->
+        <g class="tree-group" opacity="0.9">
+          <!-- Tree 1 -->
+          <polygon points="100,700 140,500 180,700" fill="#0d3b1e"/>
+          <polygon points="110,580 140,400 170,580" fill="#0f4a25"/>
+          <polygon points="120,470 140,310 160,470" fill="#145c2e"/>
+          <rect x="133" y="700" width="14" height="40" fill="#3b1f0a"/>
+          <!-- Tree 2 -->
+          <polygon points="250,720 295,510 340,720" fill="#0b3319"/>
+          <polygon points="260,600 295,400 330,600" fill="#0d4020"/>
+          <polygon points="270,490 295,320 320,490" fill="#115229"/>
+          <rect x="288" y="720" width="14" height="40" fill="#3b1f0a"/>
+          <!-- Tree 3 -->
+          <polygon points="50,740 90,530 130,740" fill="#0a2e16"/>
+          <polygon points="60,620 90,430 120,620" fill="#0c3b1d"/>
+          <polygon points="70,510 90,350 110,510" fill="#0f4a25"/>
+          <rect x="83" y="740" width="14" height="40" fill="#3b1f0a"/>
+          <!-- Tree 4 -->
+          <polygon points="400,710 445,500 490,710" fill="#0d3b1e"/>
+          <polygon points="410,590 445,390 480,590" fill="#115229"/>
+          <polygon points="420,480 445,320 470,480" fill="#145c2e"/>
+          <rect x="438" y="710" width="14" height="40" fill="#3b1f0a"/>
+          <!-- Tree 5 -->
+          <polygon points="550,730 600,510 650,730" fill="#0b3319"/>
+          <polygon points="560,610 600,400 640,610" fill="#0d4020"/>
+          <polygon points="570,500 600,340 630,500" fill="#0f4a25"/>
+          <rect x="593" y="730" width="14" height="40" fill="#3b1f0a"/>
+          <!-- Tree 6 -->
+          <polygon points="700,700 745,490 790,700" fill="#0a2e16"/>
+          <polygon points="710,580 745,380 780,580" fill="#0c3b1d"/>
+          <polygon points="720,470 745,310 770,470" fill="#115229"/>
+          <rect x="738" y="700" width="14" height="40" fill="#3b1f0a"/>
+          <!-- Tree 7 -->
+          <polygon points="850,720 895,510 940,720" fill="#0d3b1e"/>
+          <polygon points="860,600 895,400 930,600" fill="#0f4a25"/>
+          <polygon points="870,490 895,330 920,490" fill="#145c2e"/>
+          <rect x="888" y="720" width="14" height="40" fill="#3b1f0a"/>
+          <!-- Tree 8 -->
+          <polygon points="1000,710 1045,500 1090,710" fill="#0b3319"/>
+          <polygon points="1010,590 1045,390 1080,590" fill="#0d4020"/>
+          <polygon points="1020,480 1045,320 1070,480" fill="#0f4a25"/>
+          <rect x="1038" y="710" width="14" height="40" fill="#3b1f0a"/>
+          <!-- Tree 9 -->
+          <polygon points="1150,730 1200,510 1250,730" fill="#0a2e16"/>
+          <polygon points="1160,610 1200,410 1240,610" fill="#0c3b1d"/>
+          <polygon points="1170,500 1200,340 1230,500" fill="#115229"/>
+          <rect x="1193" y="730" width="14" height="40" fill="#3b1f0a"/>
+          <!-- Tree 10 -->
+          <polygon points="1300,700 1350,490 1400,700" fill="#0d3b1e"/>
+          <polygon points="1310,580 1350,380 1390,580" fill="#0f4a25"/>
+          <polygon points="1320,470 1350,310 1380,470" fill="#145c2e"/>
+          <rect x="1343" y="700" width="14" height="40" fill="#3b1f0a"/>
+          <!-- Small accent trees -->
+          <polygon points="180,760 210,620 240,760" fill="#091f10" opacity="0.7"/>
+          <polygon points="480,750 510,630 540,750" fill="#091f10" opacity="0.7"/>
+          <polygon points="760,760 790,640 820,760" fill="#091f10" opacity="0.7"/>
+          <polygon points="1090,750 1120,630 1150,750" fill="#091f10" opacity="0.7"/>
+          <!-- Ground -->
+          <rect x="0" y="740" width="1440" height="160" fill="#061209" opacity="0.9"/>
+        </g>
+        <!-- Stars -->
+        <g class="stars">
+          <circle cx="200" cy="50" r="1.5" fill="white" opacity="0.8"/>
+          <circle cx="400" cy="30" r="1" fill="white" opacity="0.6"/>
+          <circle cx="600" cy="70" r="2" fill="white" opacity="0.9"/>
+          <circle cx="800" cy="40" r="1.5" fill="white" opacity="0.7"/>
+          <circle cx="1000" cy="60" r="1" fill="white" opacity="0.5"/>
+          <circle cx="1200" cy="35" r="2" fill="white" opacity="0.8"/>
+          <circle cx="300" cy="100" r="1" fill="white" opacity="0.6"/>
+          <circle cx="700" cy="80" r="1.5" fill="white" opacity="0.7"/>
+          <circle cx="1100" cy="90" r="1" fill="white" opacity="0.5"/>
+          <circle cx="500" cy="120" r="1" fill="#7fffb0" opacity="0.4"/>
+          <circle cx="900" cy="110" r="1.5" fill="#7fffb0" opacity="0.3"/>
+        </g>
+      </svg>
+    </div>
+    <div class="scan-lines"></div>
+    <div class="glow-orb"></div>
+  </div>
+
+  <!-- NAVIGATION -->
+  <nav class="navbar">
+    <div class="nav-logo">
+      <span class="logo-geo">🌲</span>
+      <span class="logo-text">BORJOMI<span class="logo-accent"></span></span>
+    </div>
+    <ul class="nav-links">
+      <li><a href="#hero">მთავარი</a></li>
+      <li><a href="#gallery">ფოტო</a></li>
+      <li><a href="#facts">ბორჯომი</a></li>
+      <li><a href="#contact">კონტაქტი</a></li>
+    </ul>
+  </nav>
+
+  <!-- HERO SECTION -->
+  <section class="hero" id="hero">
+    <div class="hero-content">
+      <div class="hero-badge">🌿 ბორჯომი, საქართველო</div>
+      <h1 class="hero-title">
+        <span class="line1"></span>
+        <span class="line2"></span>
+      </h1>
+      <p class="hero-subtitle">განიცადე ბორჯომის ჯადოსნური სიჩუმე. მთები, ტყე, სუფთა ჰაერი — ქირაობ, ისვენებ, ახლდები.</p>
+      <div class="hero-actions">
+        <a href="#contact" class="btn-primary">📅 დაჯავშნე ახლა</a>
+        <a href="#gallery" class="btn-secondary">🖼 ნახე ფოტოები</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><span class="stat-num">3</span><span class="stat-label">ოთახი</span></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><span class="stat-num">8</span><span class="stat-label">სტუმარი</span></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><span class="stat-num">✅</span><span class="stat-label">იზოლირებული ოთახი</span></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><span class="stat-num"></span><span class="stat-label"></span></div>
+      </div>
+    </div>
+    <div class="hero-card">
+      <div class="card-header">ხელმისაწვდომობა</div>
+      <div class="card-price">₾50 <span>/ღამე</span></div>
+      <div class="card-features">
+        <div class="feature">✅ Wi-Fi</div>
+        <div class="feature">✅ დიდი აივანი</div>
+        <div class="feature">✅ ლამაზი ხედი</div>
+        <div class="feature">✅ ცენტრალური გათბობა</div>
+        <div class="feature">✅ სასმელი წყალი</div>
+        <div class="feature">✅ სამზარეულო</div>
+      </div>
+      
+    </div>
+  </section>
+
+  <!-- GALLERY SECTION -->
+  <section class="gallery-section" id="gallery">
+    <div class="section-header">
+      <div class="section-tag"> ვ</div>
+      <h2 class="section-title">სახლის <span class="accent">გალერეა</span></h2>
+      <p class="section-sub">ფოტოები მალე დაემატება — ამ სივრცეს შენი სახლის სილამაზე შეავსებს</p>
+    </div>
+        <div class="gallery-item placeholder">
+        <div class="ph-icon">🛋️</div>
+        <div class="ph-label">სახლის ფოტოები</div></div>
+      
+
+  <!-- BORJOMI FACTS SECTION -->
+  <section class="facts-section" id="facts">
+    <div class="section-header">
+      <div class="section-tag"> ბორჯომი</div>
+      <h2 class="section-title">10 <span class="accent">საინტერესო ფაქტი</span></h2>
+      <p class="section-sub">რატომ სწორედ ბორჯომი? აი, 10 მიზეზი.</p>
+    </div>
+    <div class="facts-grid">
+      <div class="fact-card" data-num="01">
+        <div class="fact-icon">💧</div>
+        <h3>მინერალური წყლის სამოთხე</h3>
+        <p>ბორჯომის მინერალური წყალი ერთ-ერთი ყველაზე ცნობილია მსოფლიოში — ბუნებრივი ნახშირმჟავა წყარო 1800-იანი წლებიდან ცნობილია სამკურნალო თვისებებით.</p>
+      </div>
+      <div class="fact-card" data-num="02">
+        <div class="fact-icon">🌲</div>
+        <h3>ეროვნული პარკი</h3>
+        <p>ბორჯომი-ხარაგაული ეროვნული პარკი ევროპის ერთ-ერთი უდიდესია — 85,000 ჰექტარი ველური ბუნება, ნაძვნარები და ხეობები.</p>
+      </div>
+      <div class="fact-card" data-num="03">
+        <div class="fact-icon">🏰</div>
+        <h3>სამეფო ისტორია</h3>
+        <p>XIX საუკუნეში ბორჯომი რომანოვების დინასტიის ზაფხულის რეზიდენცია იყო. დღემდე შემორჩენილია მათი სასახლე-მუზეუმი.</p>
+      </div>
+      <div class="fact-card" data-num="04">
+        <div class="fact-icon">🌡️</div>
+        <h3>სუფთა კლიმატი</h3>
+        <p>ბორჯომი 800 მეტრის სიმაღლეზე მდებარეობს. ზაფხულში ტემპერატურა არასოდეს აჭარბებს +26°C-ს, ზამთარი კი თოვლიანი და ზღაპრულია.</p>
+      </div>
+      <div class="fact-card" data-num="05">
+        <div class="fact-icon">🐻</div>
+        <h3>ველური ბუნება</h3>
+        <p>ეროვნულ პარკში ბინადრობს 60-ზე მეტი სახეობის ძუძუმწოვარი — მათ შორის გარეული დათვი, ფოცხვერი და კეთილშობილი ირემი.</p>
+      </div>
+      <div class="fact-card" data-num="06">
+        <div class="fact-icon">🚡</div>
+        <h3>კანატგზა</h3>
+        <p>ბორჯომს აქვს ტურისტული კანატგზა, რომელიც ქალაქის ცენტრიდან ტყის პანორამაზე ადის — ვიზიტორებისთვის ერთ-ერთი ყველაზე საყვარელი გასართობი.</p>
+      </div>
+      <div class="fact-card" data-num="07">
+        <div class="fact-icon">🌊</div>
+        <h3>მტკვრის ხეობა</h3>
+        <p>ბორჯომი მდებარეობს მტკვრის (კური) ხეობაში. მდინარე ქალაქის გამოყოფს ორ ნაწილად და ქმნის განსაკუთრებულ, ნამდვილ ლანდშაფტს.</p>
+      </div>
+      <div class="fact-card" data-num="08">
+        <div class="fact-icon">🎿</div>
+        <h3>ოთხსეზონიანი კურორტი</h3>
+        <p>ბორჯომი მთელი წლის განმავლობაში ატარებს ტურისტებს — ზაფხულში ლაშქრობა და ველოსიპედი, ზამთარში კი თოვლის სეზონი და სათხილამურო ბილიკები.</p>
+      </div>
+      <div class="fact-card" data-num="09">
+        <div class="fact-icon">🌺</div>
+        <h3>ბოტანიკური ბაღი</h3>
+        <p>ბორჯომის ბოტანიკური ბაღი 1892 წელს დაარსდა. 17 ჰექტარ ფართობზე 1000-ზე მეტი სახეობის მცენარე, ყვავილი და ხე იზრდება.</p>
+      </div>
+      <div class="fact-card" data-num="10">
+        <div class="fact-icon">🏅</div>
+        <h3>UNESCO-ს ინიციატივა</h3>
+        <p>ბორჯომ-ხარაგაულის ეროვნული პარკი UNESCO-ს მსოფლიო მემკვიდრეობის ტენტატიურ სიაშია. ბუნების ეს საგანძური საერთაშორისო აღიარებისთვის ელოდება.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT SECTION -->
+  <section class="contact-section" id="contact">
+    <div class="section-header">
+      <div class="section-tag">// კონტაქტი</div>
+      <h2 class="section-title">დაგვიკავშირდი <span class="accent">ახლავე</span></h2>
+    </div>
+    <div class="contact-wrapper">
+      <div class="contact-info">
+        <div class="info-item">
+          <span class="info-icon">📍</span>
+          <div>
+            <strong>მდებარეობა</strong>
+            <p>ბორჯომი, სამცხე-ჯავახეთი, საქართველო</p>
+          </div>
+        </div>
+        <div class="info-item">
+          <span class="info-icon">📞</span>
+          <div>
+            <strong>ტელეფონი</strong>
+            <p>+995 591 92 40 13</p>
+          </div>
+        </div>
+        <div class="info-item">
+          <span class="info-icon"></span>
+          <div>
+            
+            
+          </div>
+        </div>
+        <div class="info-item">
+          <span class="info-icon">💬</span>
+          <div>
+            <strong>WhatsApp </strong>
+            <p>+995 591 92 40 13</p>
+          </div>
+        </div>
+          </div>
+        </div>
+      </div>
+      
+        </div>
+        <div class="form-group">
+          
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+         
+          </div>
+          <div class="form-group">
+           
+          </div>
+        </div>
+        <div class="form-group">
+
+        </div>
+        <div class="form-group">
+         
+          
+       
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-logo">🌲 BORJOMI<span></span></div>
+    <p>© 2025 Borjomi. ყველა უფლება დაცულია.</p>
+    <p class="footer-sub">შექმნილია სიყვარულით ბორჯომის ბუნებისთვის 🏔️</p>
+  </footer>
+
+  <script>
+    // Smooth scroll
+    document.querySelectorAll('a[href^="#"]').forEach(a => {
+      a.addEventListener('click', e => {
+        e.preventDefault();
+        document.querySelector(a.getAttribute('href')).scrollIntoView({behavior:'smooth'});
+      });
+    });
+
+    // Reveal on scroll
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(e => { if(e.isIntersecting) e.target.classList.add('visible'); });
+    }, {threshold: 0.1});
+    document.querySelectorAll('.fact-card, .gallery-item, .info-item').forEach(el => observer.observe(el));
+
+    // Form submit
+    document.querySelector('.contact-form').addEventListener('submit', async function(e) {
+      e.preventDefault();
+      const btn = this.querySelector('.form-btn');
+      btn.textContent = '⏳ იგზავნება...';
+      btn.disabled = true;
+      try {
+        const res = await fetch('/send', {method:'POST', body: new FormData(this)});
+        const data = await res.json();
+        btn.textContent = '✅ გაიგზავნა!';
+        btn.style.background = 'linear-gradient(135deg, #1a7a3c, #2db563)';
+      } catch {
+        btn.textContent = '❌ შეცდომა — სცადე ისევ';
+        btn.disabled = false;
+      }
+    });
+  </script>
+</body>
+</html>
